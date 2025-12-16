@@ -1,0 +1,1 @@
+Welcome to the MAPS wiki! This wiki serves as the documentation for MAPS. It is under active development.
