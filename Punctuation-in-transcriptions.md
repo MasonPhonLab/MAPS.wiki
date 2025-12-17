@@ -1,4 +1,6 @@
-Punctuation in transcriptions can cause a lot of out-of-dictionary errors since the text transcriptions are [tokenized](https://en.wikipedia.org/wiki/Lexical_analysis#Tokenization) based on whitespace[^roman]. While basic functionality for punctuation removal may be useful to some users, the extra complexity adds more areas where the system can break down. It is also an NLP project in its own right to remove punctuation precisely, which can make it difficult to  Instead, some basic techniques using external solutions are offered as inspiration. This means that handling punctuation in transcriptions is left up to the user, with the exception that MAPS will uppercase all text, at the time of writing.
+Punctuation in transcriptions can cause a lot of out-of-dictionary errors since the text transcriptions are [tokenized](https://en.wikipedia.org/wiki/Lexical_analysis#Tokenization) based on whitespace. (This strategy is known to be an issue for orthographic systems that do not use spaces to separate wordlike units. Future development may address this shortcoming.)
+
+While basic functionality for punctuation removal may be useful to some users, the extra complexity adds more areas where the system can break down. It is also an NLP project in its own right to remove punctuation precisely, which can make it difficult to  Instead, some basic techniques using external solutions are offered as inspiration. This means that handling punctuation in transcriptions is left up to the user, with the exception that MAPS will uppercase all text, at the time of writing.
 
 # Source file
 
@@ -39,7 +41,9 @@ mkdir nopunct; for x in *.txt; do sed "s/[.,]//g" $x > nopunct/$x; done
 ```
 
 <details><summary>Ulysses without punctuation</summary>
+
 > Stately plump Buck Mulligan came from the stairhead bearing a bowl of lather on which a mirror and a razor lay crossed
+
 </details>
 
 <details><summary>Quijote without punctuation</summary>
@@ -50,14 +54,10 @@ mkdir nopunct; for x in *.txt; do sed "s/[.,]//g" $x > nopunct/$x; done
 
 # Adding words with punctuation to the dictionary
 
-It is also possible to simply add words with punctuation to the dictionary. This process may prove unwieldy for larger amounts of text, but it may be worthwhile for small amounts. In the "ulysses.txt" example, "Stately," could be rendered in an pronunciation dictionary as:[^format]
+It is also possible to simply add words with punctuation to the dictionary. This process may prove unwieldy for larger amounts of text, but it may be worthwhile for small amounts. In the "ulysses.txt" example, "Stately," could be rendered in an pronunciation dictionary as follows. (Note that MAPS currently assumes Arpabet style transcriptions for English; this may be addressed in future releases.)
 
 <details><summary>Arpabet</summary>
 
 `STATELY,  S T EY1 T L IY0`
 
 </details>
-
-[^roman]: This strategy is known to be an issue for orthographic systems that do not use spaces to separate wordlike units. Future development may address this shortcoming.
-
-[^format]: Note that MAPS currently assumes Arpabet style transcriptions for English. This may be addressed in future releases.
