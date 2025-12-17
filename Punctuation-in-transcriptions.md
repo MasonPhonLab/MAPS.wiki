@@ -54,7 +54,7 @@ mkdir nopunct; for x in *.txt; do sed "s/[.,]//g" $x > nopunct/$x; done
 
 # Adding words with punctuation to the dictionary
 
-It is also possible to simply add words with punctuation to the dictionary. This process may prove unwieldy for larger amounts of text, but it may be worthwhile for small amounts. In the "ulysses.txt" example, "Stately," could be rendered in an pronunciation dictionary as follows. (Note that MAPS currently assumes Arpabet style transcriptions for English; this may be addressed in future releases.)
+It is also possible to simply add words with punctuation to the dictionary. This process may prove unwieldy for larger amounts of text, but it may be worthwhile for small amounts. In the "ulysses.txt" example, "Stately," could be rendered in a pronunciation dictionary as follows. (Note that MAPS currently assumes Arpabet style transcriptions for English; this may be addressed in future releases.)
 
 <details><summary>Arpabet</summary>
 
