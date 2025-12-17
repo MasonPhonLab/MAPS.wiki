@@ -52,6 +52,26 @@ mkdir nopunct; for x in *.txt; do sed "s/[.,]//g" $x > nopunct/$x; done
 
 </details>
 
+# Using an NLP library
+
+NLP libraries offer a lot of functionality for working with natural language in a text format. More complicated or sophisticated projects may need to use such libraries as [NLTK](https://nltk.org) or [spaCy](https://spacy.io). A simple example for the *Ulysses* text is shown below, but users are encouraged to explore software as needed for their own projects, such as with [the NLTK book](https://www.nltk.org/book/).
+
+```python
+from nltk.tokenize import RegexpTokenizer
+rt = RegexpTokenizer('\w+')
+with open('ulysses.txt', 'r') as f:
+    s = f.read()
+    s_nopunct = ' '.join(rt.tokenize(s))
+with open('ulysses_nopunct.txt', 'w') as w:
+    w.write(s_nopunct)
+```
+
+<details><summary>Result of NLTK tokenization</summary>
+
+> Stately plump Buck Mulligan came from the stairhead bearing a bowl of lather on which a mirror and a razor lay crossed
+
+</details>
+
 # Adding words with punctuation to the dictionary
 
 It is also possible to simply add words with punctuation to the dictionary. This process may prove unwieldy for larger amounts of text, but it may be worthwhile for small amounts. In the "ulysses.txt" example, "Stately," could be rendered in a pronunciation dictionary as follows. (Note that MAPS currently assumes Arpabet style transcriptions for English; this may be addressed in future releases.)
