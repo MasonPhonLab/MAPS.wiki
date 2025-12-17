@@ -1,6 +1,6 @@
 Punctuation in transcriptions can cause a lot of out-of-dictionary errors since the text transcriptions are [tokenized](https://en.wikipedia.org/wiki/Lexical_analysis#Tokenization) based on whitespace. (This strategy is known to be an issue for orthographic systems that do not use spaces to separate wordlike units. Future development may address this shortcoming.)
 
-While basic functionality for punctuation removal may be useful to some users, the extra complexity adds more areas where the system can break down. It is also an NLP project in its own right to remove punctuation precisely, which can make it difficult to  Instead, some basic techniques using external solutions are offered as inspiration. This means that handling punctuation in transcriptions is left up to the user, with the exception that MAPS will uppercase all text, at the time of writing.
+While basic functionality for punctuation removal may be useful to some users, the extra complexity adds more areas where the MAPS code can break down. It is also an NLP project in its own right to remove punctuation precisely, which can make it difficult to define the scope of the project. Instead, some basic techniques using external solutions are offered as inspiration. This means that handling punctuation in transcriptions is left up to the user, with the exception that MAPS will uppercase all text, at the time of writing.
 
 # Source file
 
